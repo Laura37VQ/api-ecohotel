@@ -1,0 +1,87 @@
+/* login.css */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #e8f0ec;
+  margin: 0;
+  padding: 0;
+}
+
+/* Contenedor centrado */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Caja del formulario */
+.login-box {
+  background-color: #fffbea;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+}
+
+/* Título */
+.login-box h2 {
+  color: #006633;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 20px;
+  border: 2px solid #f3c54e;
+  outline: none;
+  box-sizing: border-box;
+}
+
+/* Botón */
+.login-box button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.login-box button:hover {
+  background-color: #1b5e20;
+}
+
+/* Mensajes */
+.mensaje {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.error { color: red; }
+.exito { color: green; }
+
+/* Link a registro */
+.text-center {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.text-center a {
+  color: #007f4f;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.text-center a:hover {
+  text-decoration: underline;
+}

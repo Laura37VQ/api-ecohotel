@@ -1,0 +1,105 @@
+/* Contenedor centrado */
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #e8f0ec;
+  font-family: 'Segoe UI', sans-serif;
+  padding: 20px;
+}
+
+/* Caja del formulario */
+.register-box {
+  background-color: #fffbea;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+}
+
+/* Título */
+.register-box h2 {
+  color: #006633;
+  margin-bottom: 20px;
+}
+
+/* Inputs y select */
+.register-box input,
+.register-box select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 20px;
+  border: 2px solid #f3c54e;
+  outline: none;
+  box-sizing: border-box;
+}
+
+/* Botón de registro */
+.register-box button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.register-box button:hover {
+  background-color: #1b5e20;
+}
+
+/* Mensajes de éxito y error */
+.mensaje {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.error { color: red; }
+.exito { color: green; }
+
+/* Link a login */
+.text-center {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.text-center a {
+  color: #007f4f;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.text-center a:hover {
+  text-decoration: underline;
+}
+
+.fecha-nacimiento-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;       /* espacio entre label e input */
+  margin: 8px 0;
+}
+
+.fecha-nacimiento-container label {
+  width: 100px;       /* menos ancho para que se corra a la izquierda */
+  font-weight: normal;
+  font-size: 0.9rem;
+  text-align: right;
+}
+
+.fecha-nacimiento-container input {
+  flex: 1; 
+  padding: 8px;
+  border-radius: 20px;
+  border: 2px solid #f3c54e;
+  outline: none;
+  box-sizing: border-box;
+}
